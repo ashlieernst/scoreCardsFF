@@ -1,0 +1,68 @@
+@charset "UTF-8";
+
+nav {
+	font-family: roboto;
+	
+
+}
+h4{
+font-family: roboto
+}
+
+.label-areaofconcern {
+  background-color: FireBrick;
+  color: MintCream;
+  border-radius: 25px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.label-developmentarea {
+  background-color: DarkOrange;
+  color: MintCream;
+  border-radius: 25px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.label-meets {
+  background-color: DarkCyan;
+  color: MintCream;
+  border-radius: 25px;
+  padding: 5px;
+  font-size: 12px;
+ 
+}
+
+.label-exceeds {
+  background-color: DarkSeaGreen;
+  color: MintCream;
+  border-radius: 25px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.label-rolemodel {
+  background-color: SeaGreen;
+  color: MintCream;
+  border-radius: 25px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+.dropdown-menu {
+  opacity: 0;
+  
+  display: block; 
+  pointer-events: none; 
+}
+
+.dropdown-menu.show {
+  opacity: 1;
+   
+  pointer-events: auto;
+}
+
+.dropdown-item a.text-danger:hover {
+  text-decoration: underline;
+}
